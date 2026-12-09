@@ -57,7 +57,7 @@
     "dependencies": {
         "@heroicons/react": "^2.2.0",
         "@jcubic/lips": "^1.0.0-beta.14",
-        "axios": "^0.23.0",
+        "axios": "^0.34.0",
         "bayes": "^1.0.0",
         "cheerio": "^1.0.0-rc.10",
         "chroma-js": "^2.1.2",
