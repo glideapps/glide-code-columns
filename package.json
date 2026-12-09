@@ -77,7 +77,7 @@
         "lodash": "^4.17.21",
         "lorem-ipsum": "^2.0.4",
         "luxon": "^2.0.2",
-        "marked": "^3.0.8",
+        "marked": "^4.0.10",
         "mathjs": "^9.5.1",
         "mini-svg-data-uri": "^1.4.4",
         "nanoid": "^3.1.30",
